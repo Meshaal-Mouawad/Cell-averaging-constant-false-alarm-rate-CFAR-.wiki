@@ -19,5 +19,6 @@ _Constant False Alarm Rate(CFAR). The center is the cell under test. The two adj
 
 # Sophisticated CFAR approaches
 More sophisticated CFAR algorithms can adaptively select a threshold level by taking a rigorous account of the statistics of the background in which targets are to be detected. This is particularly common in maritime surveillance (radar) applications, where the background of sea clutter is particularly spikey and not well approximated by additive white Gaussian noise. This is a difficult detection problem, as it is difficult to differentiate between spikes due to the sea surface returns and spikes due to valid returns from, for example, submarine periscopes. The K-distribution is a popular distribution for modelling sea clutter characteristics.
+
 # References
 [1] Scharf, Louis L. Statistical Signal Processing: Detection, Estimation, and Time Series Analysis. Addison Wesley, NY. ISBN 0-201-19038-9.
